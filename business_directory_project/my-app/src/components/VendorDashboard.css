@@ -1,0 +1,64 @@
+.vendor-dashboard {
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .vendor-form {
+    background-color: #111;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+    width: 100%;
+    max-width: 500px;
+  }
+  
+  .vendor-form h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #fff;
+  }
+  
+  .vendor-form input,
+  .vendor-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background-color: #222;
+    color: #fff;
+    font-size: 1rem;
+  }
+  
+  .vendor-form textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  
+  .vendor-form input:focus,
+  .vendor-form textarea:focus {
+    border-color: #555;
+    outline: none;
+  }
+  
+  .vendor-form button {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .vendor-form button:hover {
+    background-color: #ccc;
+  }
+  

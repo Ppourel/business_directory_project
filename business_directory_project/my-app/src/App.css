@@ -1,0 +1,75 @@
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fcf7f7;
+}
+
+.app-container {
+  padding-top: 10px;
+  padding-left: 5px;
+  padding-right: 5px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  
+}
+
+
+
+.header nav ul {
+  list-style: none;
+  display: flex;
+  gap: rem;
+}
+
+.header nav ul li {
+  cursor: pointer;
+}
+
+main {
+  flex: 1;
+  padding: 2rem;
+}
+
+.directory-section, .profile-section, .reviews-section, .map-section {
+  margin-bottom: 2rem;
+}
+
+.business-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.business-card {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.business-profile, .reviews, .interactive-map {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.map-placeholder {
+  background-color: #e0e0e0;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #666;
+  margin-top: 1rem;
+}
+
+.footer {
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+

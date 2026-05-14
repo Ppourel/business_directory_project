@@ -1,0 +1,214 @@
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+/* Business Directory Section */
+.directory-container {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.directory-title {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.filters label {
+  font-size: 16px;
+  color: #555;
+}
+
+.filters select,
+.filters input {
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Business Cards Grid */
+.business-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Individual Business Card */
+.business-card {
+  background: rgba(0, 0, 0, 0.4); /* glossy dark */
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3); /* default shadow */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #fff;
+  will-change: transform;
+}
+
+.business-card:hover {
+  animation: bounce 0.4s ease;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45); /* enhanced shadow on hover */
+}
+
+@keyframes bounce {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+.business-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.business-details {
+  padding: 15px;
+  text-align: left;
+}
+
+.business-details h3 {
+  font-size: 20px;
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+.business-details p {
+  font-size: 14px;
+  color: #ddd;
+  margin-bottom: 5px;
+}
+
+.rating {
+  font-size: 18px;
+  color: #ff9800;
+  font-weight: bold;
+}
+
+/* Button Styling */
+.details-button {
+  display: block;
+  width: 100%;
+  background-color: #000000;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease-in-out;
+  border-radius: 0 0 8px 8px;
+}
+
+.details-button:hover {
+  background-color: #ffffff;
+  color: #000000;
+  transition: 1s;
+}
+
+
+.category-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 4px 8px;
+  margin-top: 6px;
+  font-size: 12px;
+  border-radius: 8px;
+}
+
+.filters input[type="text"] {
+  padding: 8px;
+  margin-right: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Modal styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-content img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.modal-content h2 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+.modal-content button {
+  background-color: #ff9800;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.locate-button {
+  display: block;
+  width: 100%;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 6px;
+  border-radius: 0 0 8px 8px;
+  transition: background 0.3s ease-in-out;
+}
+
+.locate-button:hover {
+  background-color: #ffffff;
+  color: #ff9800;
+  transition: 1s;
+}
